@@ -1,6 +1,6 @@
 ---
 projet: HLP/habitation-la-pinede
-maj: 2026-09-15
+maj: 2026-11-29
 format: reste-a-faire/1
 ---
 
@@ -14,8 +14,10 @@ format: reste-a-faire/1
 
 ## ⛔ Bloqué chez un autre foyer
 
-- [ ] **Upload de l'icône TikTok dev portal** — assets prêts ici (`icon-512.png` + favicons), l'action (upload Basic Info + resubmit) est trackée et attendue côté `HLP/hlp-social` · `HLP/hlp-social` · depuis 10/07
 
 ## ⏸️ Mis en attente par Benjamin
 
 ## ✅ Fait
+
+## 🗄️ Archivées
+- 🗄️ 29/11 : 1 ligne(s) ouverte(s) depuis plus de 30 jours rangée(s) mot pour mot dans `_archive/2026/reste-a-faire-archive.md` (« Lot 2026-11-29 »). Pour en remettre une : la recopier sous sa section d'origine.
